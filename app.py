@@ -19,6 +19,10 @@ def admin()
 def emi plan():
     return emi plan
 
+@app.route("/abc")
+def emi plan():
+    return emi plan
+
 if __name__ == "__main__";
     app.run(Debug=True)
     
