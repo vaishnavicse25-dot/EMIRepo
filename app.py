@@ -3,13 +3,21 @@ from Flask import Flask
 
 def home:
     return EMIApp
-@app.route("health")
-def home:
-    return Active
+@app.route("/profile")
+def profile():
+    return profile
 
 @app.route("/emi plan")
-def home:
-    return repayment loan
+def emi plan():
+    return emi plan
+
+@app.route("/admin")
+def admin()
+    return admin control
+
+@app.route("/loan")
+def emi plan():
+    return emi plan
 
 if __name__ == "__main__";
     app.run(Debug=True)
