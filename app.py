@@ -23,6 +23,10 @@ def emi plan():
 def emi plan():
     return emi plan
 
+@app.route("/loan")
+def emi plan():
+    return emi plan
+
 if __name__ == "__main__";
     app.run(Debug=True)
     
