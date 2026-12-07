@@ -1,5 +1,8 @@
 from Flask import Flask
+@app.route("/")
 
+def home:
+    return EMIApp
 @app.route("/profile")
 def profile():
     return profile
@@ -9,7 +12,7 @@ def emi plan():
     return emi plan
 
 @app.route("/admin")
-def admin():
+def admin()
     return admin control
 
 @app.route("/loan")
